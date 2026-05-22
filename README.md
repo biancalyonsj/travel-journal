@@ -1,16 +1,16 @@
-# React + Vite
+<h1 align="center">My Mini Travel Journal</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![image alt](https://github.com/biancalyonsj/travel-journal/blob/6d0b2fc89d6bcba77e438ae99f40de075a91a8a5/src/assets/demo.jpg)
 
-Currently, two official plugins are available:
+<p>Created a simple mini travel journal using React</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<h2>Concepts Learned</h2>
+<h3>Data-Driven React Components</h3>
+<li>Understanding the importance of reusability in React</li>
+<li>Understanding how props are the primary vehicle in implementing reusability in data-driven React Components</li>
+<li>Learning how to pass a prop into a component</li>
+<li>Learning how to recieve props in a component and their data type</li>
+<li>Learning how to destructure a prop</li>
+<li>Creating components from an array of data</li>
+<li>Learning how to use the .map() to create an array of raw data into an array of JSX elements that can be displayed on the page</li>
+<li>Creating an array of journal entry object that is iterated over using a map function to create Entry components</li>
